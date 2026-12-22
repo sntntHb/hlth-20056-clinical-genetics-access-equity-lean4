@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20056: Equitable Access to Clinical Genetics and Genomic Medicine",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20056: Providing Benefits of Clinical Genetics to Those in Need (Hawkins & Hayden, Genet. Med. 2011)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "clinical-genetics",
+    "health-equity",
+    "genomic-medicine",
+    "hlth-20056"
+  ]
+}
